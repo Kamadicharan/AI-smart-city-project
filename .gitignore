@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+smart_city.db
+uploads/*
+models/*
+.venv/
+.env

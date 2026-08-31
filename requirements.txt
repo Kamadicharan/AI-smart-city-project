@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+scikit-learn
+plotly
+streamlit-folium
+folium
+Pillow
+opencv-python
+ultralytics
+
+python-dotenv
